@@ -24,4 +24,4 @@ The design is focuses on precise timing calculation for the FPGA's digital timin
 
 
 ## Images
-
+![Oscilloscope waveform on VGA monitor](20241105_180742.jpg)
