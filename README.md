@@ -14,7 +14,7 @@ The design is focuses on precise timing calculation for the FPGA's digital timin
 ## Repository structure
 * `/src`: Primary Verilog design file, paired **respectively with their Simulation testbench** used for timing verification in Vivado.
 * `/docs`: Full **technical documentation** including the `FPGA_VGA_Monitor_Controller_Design_Report.pdf`.
-* * `/images`: Contains images from the project!.
+* `/images`: Contains images from the project!.
 
 
 ## How to Deploy
