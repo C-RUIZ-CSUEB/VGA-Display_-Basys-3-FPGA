@@ -25,5 +25,5 @@ The design is focuses on precise timing calculation for the FPGA's digital timin
 
 ## Images
 
-<img src="20241105_180742.jpg" width="500" alt="Oscilloscope waveform on VGA monitor">
-<img src="20241105_180642.jpg" width="500" alt="Oscilloscope waveform on VGA monitor">
+<img src="20241105_180742.jpg" width="500" alt="Oscilloscope waveform of 31.25kHz frequency for HSYNC">
+<img src="20241105_180642.jpg" width="500" alt="Oscilloscope waveform of 59.98Hz frequency for VSYNC">
