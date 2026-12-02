@@ -21,3 +21,7 @@ The design is focuses on precise timing calculation for the FPGA's digital timin
 2. **Synthesis**: Open the project in Xilinx Vivado and add the source file from `/src`
 3. **Implementation**: Generate the bitstream and program onto the **Artix-7 FPGA**.
 4. **Documentation**: Reference `FPGA_VGA_Monitor_Controller_Design_Report.pdf` for detailed hardware analysis and figures :)
+
+
+## Images
+
