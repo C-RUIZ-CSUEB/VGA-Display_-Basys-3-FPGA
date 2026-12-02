@@ -12,8 +12,7 @@ The design is focuses on precise timing calculation for the FPGA's digital timin
 * **Real-Time VGA Visualization**: Engineered a 25MHz pixel clock and synchronization logic (hsync/vsync) to map 12-bit digital values to assigned X-range and Y-range.
 
 ## Repository structure
-* `/src`: Primary Verilog design file (Placeholder)
-* `/sim`: Simulation testbench (Placeholder) used for timing verification in Vivado
+* `/src`: Primary Verilog design file, paired respectively with their Simulation testbench used for timing verification in Vivado.
 * `/docs`: Full **technical documentation** including the `FPGA_VGA_Monitor_Controller_Design_Report.pdf`.
 
 ## How to Deploy
